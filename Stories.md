@@ -1,5 +1,4 @@
-# Stories and Story Episodes
-
+# Story Types and Stories
 ## Story Types
 
 Stories are a way to organize content into different categories.
