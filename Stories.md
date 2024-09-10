@@ -13,7 +13,7 @@ Stories can be global, meaning they apply
 to many different sports (i.e. Post-Game Report),
 or they can be relative to a specific sport (i.e. Morning Skate).
 
-Story Types consist of the following content:
+### Story Types consist of the following content:
 
 - Name: the name of the story type.
 The name should be broken into **two** parts for the next two components.
