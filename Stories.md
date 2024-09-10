@@ -1,5 +1,4 @@
-# Story Types and Stories
-## Story Types
+# Story Types
 
 Stories are a way to organize content into different categories.
 Examples of different story types are:
@@ -12,7 +11,7 @@ Stories can be global, meaning they apply
 to many different sports (i.e. Post-Game Report),
 or they can be relative to a specific sport (i.e. Morning Skate).
 
-### Story Types consist of the following content:
+## Story Types consist of the following content:
 
 - Name: the name of the story type.
 The name should be broken into **two** parts for the next two components.
@@ -36,7 +35,7 @@ a grouping here
     together, rather than grouping
     pre-game and post-game reports exclusivly.
 
-## Story Episodes
+# Stories
 
 These are simply stories which *optionally* employ a story-type.
 **Stories are centered around a main video.**
@@ -44,15 +43,15 @@ Each story required a specific youtube video to be referenced.
 Stories do not need a specific story-type, however,
 story types provide stories with filtration, rich-thumnbnail images, and metadata.
 
-### Stories with and without story-types
+## Stories with and without story-types
 
 | With a **Story-Type** | Without a **Story-Type** |
 | -------------- | --------------- |
 | <img src="./stories/post-game-report-thumbnail.png" height="200px"/>| <img src="./stories/story-thumbnail.png" height="200px"/> |
 
----
-Stories consist of the following content:
-[Referenced Story](https://www.guerillasports.net/episodes-stories/deion-sanders-not-happy-despite-first-win)
+
+## Stories consist of the following content:
+<br/>[Referenced Story](https://www.guerillasports.net/episodes-stories/deion-sanders-not-happy-despite-first-win)
 
 - Name: A descriptive name of the content covered in the story.
   - Deion Sanders not happy despite first win
