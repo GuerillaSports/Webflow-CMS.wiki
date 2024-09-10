@@ -1,6 +1,6 @@
 # Articles
 
-Articles, like [Stories](../Stories.md), can have a story-type, however,
+Articles, like [Stories](/Stories), can have a story-type, however,
 unlike stories, are text based and **do not** rely on a video.
 
 **Note:** The body of an article should contain
