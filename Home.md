@@ -1,0 +1,3 @@
+# Guerilla Sports Website (CMS) Documentation. 
+Here you will find documentation which covered the various types of content you can create with the GS-CMS, and everything you need to know to create it! 
+
