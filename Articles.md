@@ -17,7 +17,7 @@ Articles contain the following content:
 - Description: a hook for your audience
 and an SEO description for the article.
 - Author: the author of the article
-For adding a new author see [Authors]()
+For adding a new author see [Authors](./Authors)
   - Meghan Angley
 - Image: The main article thumbnail.
 Only required to feature the article.
