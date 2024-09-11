@@ -1,6 +1,6 @@
 # Articles
 
-Articles, like [Stories](../stories/stories.md), can have a story-type, however,
+Articles, like [Stories](./Stories), can have a story-type, however,
 unlike stories, are text based and **do not** rely on a video.
 
 **Note:** The body of an article should contain
@@ -17,13 +17,12 @@ Articles contain the following content:
 - Description: a hook for your audience
 and an SEO description for the article.
 - Author: the author of the article
-For adding a new author see [Authors]()
+For adding a new author see [Authors](./Authors)
   - Meghan Angley
 - Image: The main article thumbnail.
 Only required to feature the article.
-<img src="./articles/article-thumbnail.png" height="300px" />
-- Feature: a switch to optionally feature the article.
-<br/>**Note:** Featured articles show up as follows:
+<br/><img src="./articles/article-thumbnail.png" height="300px" />
+- Feature: a switch to optionally feature the article. **Note:** Featured articles show up as follows:
   - Most recently featured article
 <br/><br/><img src="./articles/featured-articles_new.png" height="600px" />
   - 2 most-recently featured articles older than the most-recent.
@@ -41,7 +40,7 @@ For adding a new home team, see [Home Teams]().
 - Opponent: If the article references a specific game, select the opponent.
 For adding a new opponent team, see [Opponent Teams]()
 - Story Type: If the article conforms to an existing story-type
-select it here. See [Story Types](../stories/stories.md) for more information.
+select it here. See [Story Types](./Stories) for more information.
 - Story Title: Unfinished feature?
 If the article does not conform to an existing story-type
 create a one-off name here.
