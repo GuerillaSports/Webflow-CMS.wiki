@@ -13,7 +13,10 @@ A CMS, or *Content Management System*, allows users or admins to add, edit, or d
 While a CMS offers no-code solutions for editing website content, not all content is editable. The GS CMS allows users to manage **Stories**, **Articles**, and **Podcast Episodes**, along with additional architectural content*.
 
 **Non-editable Content**  
-If updates are needed for content not supported by the CMS, you’ll need to access the [Guerilla Sports Webflow Workspace](https://webflow.com/dashboard?workspace=blakes-workspace-1aed21), open the *website designer*, and manually update the content. Though this process remains largely no-code, it is considered a <span style="color: #ed4337;">dangerous and destructive action</span>. It is highly recommended to consult a trusted developer for these changes.
+If updates are needed for content not supported by the CMS, you’ll need to access the [Guerilla Sports Webflow Workspace](https://webflow.com/dashboard?workspace=blakes-workspace-1aed21), open the *website designer*, and manually update the content. 
+
+> [!WARNING]
+>Though this process remains largely no-code, it is considered a **dangerous and destructive action**. It is highly recommended to consult a trusted developer for these changes.
 
 ### Editable CMS Content
 
