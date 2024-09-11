@@ -67,7 +67,7 @@ References a home team to enrich the story with data like team logo, main color,
 
 ### Opponent
 
-If the story covers a game, select the opposing team. To add an opponent, see [Opposing Teams](./Teams#opposing-teams).  
+If the story covers a game, select the opposing team. To add an opponent, see [Opponent Teams](./Teams#opponent-teams).  
   Example: *North Dakota State*  
   <br/><img src="./stories/story-post-game-cu-buffs__opponent.png" height="300px" alt="Opponent example" />
 
