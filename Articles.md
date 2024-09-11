@@ -1,5 +1,3 @@
-# Articles
-
 Articles, like [Stories](./Stories), can have a story type. However, unlike stories, articles are text-based and **do not** rely on a video.
 
 > [!WARNING]  
