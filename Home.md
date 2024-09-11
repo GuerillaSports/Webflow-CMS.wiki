@@ -1,8 +1,8 @@
 <img src="./home/gs-full-wordmark.svg" width="100%" />
 
 1. [What is the Guerilla Sports CMS?](#what-is-the-guerilla-sports-cms)
-2. What content on the website is editable?
-3. How do I edit CMS content?
+2. [What content on the website is editable?](#what-content-on-the-website-is-editable)
+3. [How do I edit CMS content?](#how-do-i-edit-cms-content)
 
 ## What is the Guerilla Sports CMS?
 
