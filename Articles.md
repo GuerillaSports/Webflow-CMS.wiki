@@ -68,7 +68,10 @@ If the article conforms to an existing story type, select it here. See [Story Ty
 
 ### Story Title  
 
-An unfinished feature? If the article does not conform to an existing story type, create a one-off name here. See [Story Types](../stories/stories.md) for more information.
+> [!NOTE]
+> Possibly an unfinished/unused feature
+
+If the article does not conform to an existing story type, create a one-off name here. See [Story Types](../stories/stories.md) for more information.
 
 ### Pre-game or Post-game  
 
