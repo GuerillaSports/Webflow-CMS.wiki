@@ -40,7 +40,8 @@ Information like sort order and discoverable links.
 
 Refer to this example: [Referenced Episode](https://www.guerillasports.net/episodes-podcasts/hoops-your-daddy-008)
 
-Podcast episodes are related to a **Podcast** as a child*.
+> [!NOTE]
+> Podcast episodes are related to a **Podcast** as a child*.
 
 ## Podcast Episodes Components
 
