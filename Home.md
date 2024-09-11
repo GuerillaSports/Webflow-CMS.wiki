@@ -57,7 +57,7 @@ allowing you access to edit
 CMS content in the various collections** which power the website.
 
 ---
-\* **<span id="architectural-content">Architectural Content</span>** is data which something like an article relies upon.
+\* <span id="architectural-content">**Architectural Content**</span> is data which something like an article relies upon.
 For example, If you write an article which discusses the *Colorado Avalanche*,
 and you select the Avs as the home-team when publishing that article,
 the data for the Avs (including, but not limited to, the team logo and main color)
