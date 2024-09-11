@@ -4,6 +4,8 @@
   - [Story Types](./Stories#story-types)
   - [Stories](./Stories#stories)
 - [Podcasts and Podcast Episodes](./Podcasts)
+  - [Podcasts](./Podcasts#podcasts)
+  - [Podcast Episodes](./Podcasts#podcast-episodes)
 - [Articles](./Articles)
 - [Home and Opposing Teams](./Teams)
 - [Authors](./Authors)

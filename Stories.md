@@ -61,13 +61,13 @@ A descriptive title summarizing the story's content.
 
 ### Home Team
 
-References a home team to enrich the story with data like team logo, main color, and league. To add a home team, see [Home Teams]().  
+References a home team to enrich the story with data like team logo, main color, and league. To add a home team, see [Home Teams](./Teams#home-teams).  
   Example: *Colorado Buffaloes*  
   <br/><img src="./stories/story-post-game-cu-buffs__team.png" height="300px" alt="Home Team example" />
 
 ### Opponent
 
-If the story covers a game, select the opposing team. To add an opponent, see [Opposing Teams]().  
+If the story covers a game, select the opposing team. To add an opponent, see [Opposing Teams](./Teams#opposing-teams).  
   Example: *North Dakota State*  
   <br/><img src="./stories/story-post-game-cu-buffs__opponent.png" height="300px" alt="Opponent example" />
 
@@ -102,7 +102,7 @@ If the story is an exclusive interview, provide the interviewee's name.
 
 ### Author
 
-The author or curator of the story. To add a new author, see [Authors]().  
+The author or curator of the story. To add a new author, see [Authors](./Authors).  
   Example: *Jay Boersma*
 
 ### Score Home & Score Away

@@ -1,76 +1,93 @@
-# Podcasts and Podcast Episodes
+# Podcasts
 
-## Podcasts
+A podcast is a collection of episodes centered around a particular theme or topic. For example, Guerilla Sports' podcast *Hoops Your Daddy* features Liv Moods sharing her fiery opinions on everything NBA, especially the Denver Nuggets.
 
-A podcast is a collection of episodes surrounding a theme or topic.
-For example, the Guerilla Sports' podcast *Hoops Your Daddy*
-follows Liv Moods and her spicy takes thorough
-her opinions on all things NBA and Denver Nuggets.
+## Podcast Components
 
-A podcast consists of five main components. Using *Hoops Your Daddy* as an example:
+A podcast consists of five key components. Using *Hoops Your Daddy* as an example:
 
-1. Name:
-    - *Hoops Your Daddy*
-2. Logo: a square SVG logo which identifies the podcast
-<br/> <br/><img src="./podcasts/hoops_your_daddy_logo.svg" height="100px" alt="Hoops your daddy logo" />
-3. Title: Likely the same as the Name
-    - *Hoops Your Daddy*
-4. Description: A hook to entise and excite an audience
-    - Liv Moods, and her classic spicy takes,
-    gives her opinion on all things NBA and Denver Nuggets.
-5. Metadata: a collection of information like sort-order and discoverable links
-    - Spotify Link
-    - Apple Link
-    - Sort/Filter Order
-    - Show On website: a switch which enables the
-    podcast to show up as a filter on the Podcasts landing page:
-<br/><img src="./podcasts/podcast-filters.png" height="100px" alt="Podcast filter on landing page."/>
+### Name
 
-// NOTE: Should move this to it's own section. The above content explains well enough how one should add a podcast.
+   Example: *Hoops Your Daddy*
 
-### <h3 id="creating-a-podcast">Creating a new podcast</h3>
+### Logo
 
-To add a new podcast, navigate to the [Guerilla Sports site](www.guerillasports.net?edit) and login as a content editor.
-(for help with logging in as a content editor, see [Editing Site Content]()).
+A square SVG logo that identifies the podcast.  
+   <br/><img src="./podcasts/hoops_your_daddy_logo.svg" height="200px" alt="Hoops Your Daddy logo" />
 
-- Click the icon in the bottom-left corder to show collections.
-- You should see a tab named "GS Podcasts"
-- Click "New".
-- Enter the above information and save.
-- Optionally publish the new podcast if ready.
+### Title
 
-## Podcast Episodes
+Often the same as the podcast name.  
+   Example: *Hoops Your Daddy*
 
-Episodes are related to a **Podcast** as a child.
-Episodes consist of the following content:
+### Description
 
-- Episode Name: Can be the unique title of the episode
-or reference the name of the podcast followed by the episode number.
-Episode naming should be consistent with other episodes,
-but can differ between podcasts.
-  - *Hoops Your Daddy 008*
-- Date: release/publish date of the episode
-  - 05/12/2024
-- Podcast: the parent podcast. The podcast must first be created. See [Creating A Podcast](#creating-a-podcast).
-  - *Hoops Your Daddy*
-- Episode number: in the format `001`, enter the episode number
-  - 008
-- Description: A brief description of the episode.
-This should aim to hook the audience, and serve as the
-SEO description for the episode.
-  - GAME 4 DEN @ MIN.
-  Liv Moods is LIVE from the Guerilla Sports Studios to
-  breakdown Game 4 of the Round 2 Series between the
-  Denver Nuggets and the Minnesota Timberwolves.
-- Supporting Content: a rich-text body for additional content
-- Thumbnail Image: a supporting image to hook the audience.
-This image should feature the subject of the image **on the right-side**.
-Otherwise, the subject of the image may be covered by the podcast logo.
-<br/><br/><img src="./podcasts/hoops_your_daddy_ep008_thumbnail.jpg" height="100px"/>
-- Author: Likely the main talent in the podcast.
-For adding a new Author, see [Authors]()
-  - Liv Moods
-- Team-Ref: the team associated with the episode.
-This allows the team logo to appear on the thumbnail.
-For adding a new home team, see [Home Teams]()
-  - Denver Nuggets
+A brief, engaging hook that excites the audience.  
+   Example: *Liv Moods, known for her spicy takes, gives her opinion on all things NBA and Denver Nuggets.*
+
+### Metadata
+
+Information like sort order and discoverable links.  
+
+- Spotify Link  
+- Apple Link  
+- Sort/Filter Order  
+- Show on Website: A switch that enables the podcast to appear as a filter on the Podcasts landing page.  
+
+<br/><img src="./podcasts/podcast-filters.png" width="100%" alt="Podcast filter on landing page" />
+
+# Podcast Episodes
+
+Refer to this example: [Referenced Episode](https://www.guerillasports.net/episodes-podcasts/hoops-your-daddy-008)
+
+Podcast episodes are related to a **Podcast** as a child.
+
+## Podcast Episodes Components
+
+### Episode Name
+
+The unique title of the episode or the podcast name followed by the episode number. Naming should be consistent across episodes, but may vary between different podcasts.  
+  Example: *Hoops Your Daddy 008*
+
+### Date
+
+The release or publish date of the episode.  
+  Example: *05/12/2024*
+
+### Podcast
+
+The parent podcast to which the episode belongs. The podcast must be created first.
+  Example: *Hoops Your Daddy*  
+  <br/><img src="./podcasts/podcast-episode__parent.png" width="100%" alt="Parent podcast example" />
+
+### Episode Number
+
+The episode number, entered in the format `001`.  
+  Example: *008*  
+  <br/><img src="./podcasts/podcast-episode__episode.png" width="100%" alt="Episode number example" />
+
+### Description
+
+A brief, engaging description of the episode, intended to hook the audience. This description also serves as the SEO snippet for the episode.  
+  Example: *GAME 4 DEN @ MIN. Liv Moods goes live from the Guerilla Sports Studios to break down Game 4 of the Round 2 Series between the Denver Nuggets and the Minnesota Timberwolves.*  
+  <br/><img src="./podcasts/podcast-episode__desc.png" width="100%" alt="Episode description example" />
+
+### Supporting Content
+
+A rich-text body for additional content related to the episode.
+
+### Thumbnail Image
+
+A supporting image designed to hook the audience. The subject of the image should be placed on the **right side**, as the podcast logo may cover the left side.  
+  <br/><img src="./podcasts/hoops_your_daddy_ep008_thumbnail.jpg" height="200px" alt="Episode thumbnail example" />
+
+### Author
+
+The main talent or creator of the podcast. For adding a new author, see [Authors](./Authors).  
+  Example: *Liv Moods*
+
+### Team-Ref
+
+The team associated with the episode, allowing the team logo to appear on the thumbnail. For adding a new home team, see [Home Teams](./Teams#home-teams).  
+  Example: *Denver Nuggets*  
+  <br/><img src="./podcasts/podcast-episode__team-ref.png" height="200px" alt="Team reference example" />
