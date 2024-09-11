@@ -43,7 +43,7 @@ To edit content, you first need access to a content-editor account. You can eith
 via your own account.
 
 Once you have access as a content-editor, utilize the following link to log in: [Edit the Guerilla Sports Website](https://www.guerillasports.net?edit).
-> [!Note] How the edit link works
+> [!NOTE] 
 > Should you run into issues using the above link, use the following steps to open the editor login:
 >
 > 1. Navigate to the Guerilla Sports website
