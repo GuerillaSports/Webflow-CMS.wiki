@@ -39,8 +39,8 @@ Story types can be grouped with other story types for organizational purposes. F
 # Stories
 
 Stories are the core content pieces, always centered around a main video. A story may optionally use a story type, which helps with filtering, rich thumbnail generation, and metadata enrichment.
-
-Each story requires a specific YouTube video to be referenced but does not need to belong to a story type.
+> [!NOTE]
+Each story <span style="color: #ed4337;">requires a specific YouTube video</span> to be referenced but does not need to belong to a story type.
 
 ## Stories with and without Story Types
 
