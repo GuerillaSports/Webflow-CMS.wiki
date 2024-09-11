@@ -1,97 +1,125 @@
 # Story Types
 
-Stories are a way to organize content into different categories.
-Examples of different story types are:
+Story types help organize content into categories. Examples include:
 
 - Post-game Report
 - Practice Report
 - Coach's Presser
 
-Stories can be global, meaning they apply
-to many different sports (i.e. Post-Game Report),
-or they can be relative to a specific sport (i.e. Morning Skate).
+Story types can be global, meaning they apply to multiple sports (e.g., Post-game Report), or they can be specific to a particular sport (e.g., Morning Skate for Hockey).
 
-## Story Types consist of the following content:
+## Story Type Components
 
-- Name: the name of the story type.
-The name should be broken into **two** parts for the next two components.
-  - *Post-game Report*
-  - Blue Text: Not always blue-text, however
-this designates the top text colored by the
-team color, or blue if no team is provided. (Note, that
-for a Post-game report, a team should always be provided as
-not to confuse the audience.)
-    - Post-game
-  <br/><br/><img src="./stories/post-game-report-thumbnail__blue-text-highlight.png" height="300px" alt="post-game-report thumbnail blue text highlight" />
-  - Outlined text: The 2nd half of the story type name.
-    - Report
-  <br/><br/><img src="./stories/post-game-report-thumbnail__outlined-text-highlight.png" height="300px" alt="post-game-report thumbnail outlined text highlight" />
-- Grouping: This may change in the future,
-but should this type be grouped with other story-types
-rather than with other stories of this type, provide
-a grouping here
-  - Game Report
-    - This will allow you to group post-game and pre-game reports
-    together, rather than grouping
-    pre-game and post-game reports exclusivly.
+Each story type consists of the following elements:
+
+### Name
+
+The name of the story type, typically broken into two parts:  
+  Example: *Post-game Report*
+
+### Blue Text
+
+While not always blue, this is the top text colored by the team’s main color (or blue if no team is provided). For a Post-game Report, always ensure a team is provided to avoid audience confusion.  
+  Example: *Post-game*  
+  <br/><img src="./stories/post-game-report-thumbnail__blue-text-highlight.png" height="300px" alt="Post-game Report thumbnail with blue text highlight" />
+
+### Outlined Text
+
+The second half of the story type name.  
+  Example: *Report*  
+  <br/><img src="./stories/post-game-report-thumbnail__outlined-text-highlight.png" height="300px" alt="Post-game Report thumbnail with outlined text highlight" />
+
+### Grouping
+
+Story types can be grouped with other story types for organizational purposes. For instance, you might group Pre-game and Post-game reports under a broader category like "Game Report."  
+  Example: *Game Report*  
+
+- This allows you to group both Pre-game and Post-game reports together instead of separately.
 
 # Stories
 
-These are simply stories which *optionally* employ a story-type.
-**Stories are centered around a main video.**
-Each story required a specific youtube video to be referenced.
-Stories do not need a specific story-type, however,
-story types provide stories with filtration, rich-thumnbnail images, and metadata.
+Stories are the core content pieces, always centered around a main video. A story may optionally use a story type, which helps with filtering, rich thumbnail generation, and metadata enrichment.
 
-## Stories with and without story-types
+Each story requires a specific YouTube video to be referenced but does not need to belong to a story type.
 
-| With a **Story-Type** | Without a **Story-Type** |
-| -------------- | --------------- |
-| <img src="./stories/post-game-report-thumbnail.png" height="200px"/>| <img src="./stories/story-thumbnail.png" height="200px"/> |
+## Stories with and without Story Types
 
+| With a **Story Type** | Without a **Story Type** |
+| --------------------- | ------------------------ |
+| <img src="./stories/post-game-report-thumbnail.png" height="200px" alt="Story with story type thumbnail"/> | <img src="./stories/story-thumbnail.png" height="200px" alt="Story without story type thumbnail" /> |
 
-## Stories consist of the following content:
-<br/>[Referenced Story](https://www.guerillasports.net/episodes-stories/deion-sanders-not-happy-despite-first-win)
+## Story Components
 
-- Name: A descriptive name of the content covered in the story.
-  - Deion Sanders not happy despite first win
-- Home Team: references a home team hydrate the story
-with data about that team, their logo, and league.
-For adding a home team see [Home Teams](). Choosing a Team
-leverages the team logo, main color, and more providing a
-rich user-experience.
-  - Colorado Buffaloes
-  <br/><br/><img src="./stories/story-post-game-cu-buffs__team.png" height="300px" alt="" />
-- Opponent: if the story covers a specific game, choose the opponent.
-For adding an opposing team, see [Opposing Teams]().
-  - North Dakota State
-  <br/><br/><img src="./stories/story-post-game-cu-buffs__opponent.png" height="300px" alt="" />
-- Date: publishing date
-  - 08/29/2024
-- Story Type: references a story type
-  - Post-game Report
-  <br/><br/><img src="./stories/story-post-game-cu-buffs__story-type.png" height="300px" alt="" />
-- Story Title: Unfinished feature?
-Should allow you to do a one-off story-type
-without having to create a new one.
-- Pre-game or Post-game: if a score is provide,
-it will show if "post-game" is selected. Select "NA" if the story
-is neither pre or post game.
-  - Post-game
-  <br/><br/><img src="./stories/story-post-game-cu-buffs__post-game.png" height="300px" alt="" />
-- Feature: toggle if the story should be featured at the top of the
-landing page.
-- Name if exclusive-interview: should it be exclusive, and of the
-exclusive-interview story type, add the interviewee's name.
-- Author: the author / curator of the story.
-To add a new author see [Authors]()
-  - Jay Boersma
-- Score Home & Score Away: away referrs to the opponent.
-  - Score Home: 31
-  - Score Away: 26
-  <br/><br/><img src="./stories/story-post-game-cu-buffs__post-game.png" height="300px" alt="" />
+Refer to the following example story: [Referenced Story](https://www.guerillasports.net/episodes-stories/deion-sanders-not-happy-despite-first-win)
 
-- Youtube URL: the youtube video the story is centered around
-  - <https://youtu.be/sKWG3fGmWGI>
-  <br/><br/><img src="./stories/story-youtube-video.png" width="100%" alt="" />
-- Blurhash: please ignore this field. I'm working on something :)
+Each story consists of the following elements:
+
+### Name
+
+A descriptive title summarizing the story's content.  
+  Example: *Deion Sanders not happy despite first win*
+
+### Home Team
+
+References a home team to enrich the story with data like team logo, main color, and league. To add a home team, see [Home Teams]().  
+  Example: *Colorado Buffaloes*  
+  <br/><img src="./stories/story-post-game-cu-buffs__team.png" height="300px" alt="Home Team example" />
+
+### Opponent
+
+If the story covers a game, select the opposing team. To add an opponent, see [Opposing Teams]().  
+  Example: *North Dakota State*  
+  <br/><img src="./stories/story-post-game-cu-buffs__opponent.png" height="300px" alt="Opponent example" />
+
+### Date
+
+The story’s publication date.  
+  Example: *08/29/2024*
+
+### Story Type
+
+The associated story type, if applicable.  
+  Example: *Post-game Report*  
+  <br/><img src="./stories/story-post-game-cu-buffs__story-type.png" height="300px" alt="Story type example" />
+
+### Story Title
+
+A custom title for the story, allowing for one-off types without needing to create a new story type.
+
+### Pre-game or Post-game
+
+Indicate whether the story covers pre-game, post-game, or neither. If a score is included, it will display only for post-game stories.  
+  Example: *Post-game*  
+  <br/><img src="./stories/story-post-game-cu-buffs__post-game.png" height="300px" alt="Post-game selection example" />
+
+### Feature
+
+Toggle if the story should be featured at the top of the landing page.
+
+### Exclusive Interview Name
+
+If the story is an exclusive interview, provide the interviewee's name.
+
+### Author
+
+The author or curator of the story. To add a new author, see [Authors]().  
+  Example: *Jay Boersma*
+
+### Score Home & Score Away
+
+Enter the scores for the home and away teams, respectively.  
+  Example:  
+
+- Score Home: 31  
+- Score Away: 26  
+  <br/><img src="./stories/story-post-game-cu-buffs__post-game.png" height="300px" alt="Score example" />
+
+### YouTube URL
+
+The YouTube video around which the story is centered.  
+  Example: <https://youtu.be/sKWG3fGmWGI>  
+  <br/><img src="./stories/story-youtube-video.png" width="100%" alt="YouTube video example" />
+
+### BlurHash
+
+Ignore this field for now—this is part of an ongoing experiment.

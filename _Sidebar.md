@@ -1,6 +1,8 @@
 - [Home](./Home)
 - [How to Edit CMS Content](./Home#how-do-i-edit-cms-content)
 - [Stories and Story-Types](./Stories)
+  - [Story Types](./Stories#story-types)
+  - [Stories](./Stories#stories)
 - [Podcasts and Podcast Episodes](./Podcasts)
 - [Articles](./Articles)
 - [Home and Opposing Teams](./Teams)
