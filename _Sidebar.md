@@ -7,5 +7,6 @@
   - [Podcasts](./Podcasts#podcasts)
   - [Podcast Episodes](./Podcasts#podcast-episodes)
 - [Articles](./Articles)
+  - [Designing Articles](./Designing-Articles)
 - [Home and Opposing Teams](./Teams)
 - [Authors](./Authors)
