@@ -1,5 +1,3 @@
-# Teams
-
 Teams are considered **Architectural or Supporting Content**. If a piece of content (e.g., a [Story](./Stories)) references a specific game, one or more teams should be selected when building that content to include the team's logo, league, name, and colors.
 
 > [!NOTE]  
