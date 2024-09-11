@@ -69,6 +69,9 @@ Example: The CU Buffs' color is `#cfb87c`. According to the [Color Contrast Chec
 | ------------------------------- | ------------------------- |
 | <img src="./teams/contrast-fail.png" width="100%" alt="Failed color contrast" /> | <img src="./teams/contrast-pass.png" width="100%" alt="Passed color contrast" /> |
 
+Notice the use of white for the Avalanche's label text color, vs the use of black for the bronco's label text color:
+<br/><img src="./teams/text-color-example.png" width="100%" />
+
 ### League
 
 Select the league to which the team belongs. This helps with sorting and filtering.  
