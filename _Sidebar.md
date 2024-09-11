@@ -1,2 +1,2 @@
 - [Home](./Home)
-- [How to Edit CMS Content](#how-to-i-edit-cms-content)
+- [How to Edit CMS Content](./Home#how-do-i-edit-cms-content)
