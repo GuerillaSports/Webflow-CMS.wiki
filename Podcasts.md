@@ -40,7 +40,7 @@ Information like sort order and discoverable links.
 
 Refer to this example: [Referenced Episode](https://www.guerillasports.net/episodes-podcasts/hoops-your-daddy-008)
 
-Podcast episodes are related to a **Podcast** as a child.
+Podcast episodes are related to a **Podcast** as a child*.
 
 ## Podcast Episodes Components
 
@@ -91,3 +91,5 @@ The main talent or creator of the podcast. For adding a new author, see [Authors
 The team associated with the episode, allowing the team logo to appear on the thumbnail. For adding a new home team, see [Home Teams](./Teams#home-teams).  
   Example: *Denver Nuggets*  
   <br/><img src="./podcasts/podcast-episode__team-ref.png" height="200px" alt="Team reference example" />
+
+\* **Child** means a podcast may have multiple **children** (episodes), but a podcast episode only has a single **parent** (the podcast). This is also know as a one-to-many relationship (from the podcast or **parent**), and a many-to-one relationship (from the episode or **child**).
