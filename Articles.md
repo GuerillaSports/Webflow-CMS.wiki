@@ -4,7 +4,7 @@ Articles, like [Stories](./Stories), can have a story type. However, unlike stor
 
 > [!WARNING]  
 > The body of an article should contain **typographic**, **photographic**, or other **graphic** elements to help the reader stay engaged and follow through the article.
-> See [Designing the body of an article](./Designing-Articles)
+> See [Designing the body of an article](./Designing-Articles) for more information.
 
 ## Article Components
 
