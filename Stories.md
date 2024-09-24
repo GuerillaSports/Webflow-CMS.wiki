@@ -84,6 +84,9 @@ The associated story type, if applicable.
 
 ### Story Title
 
+**NEW**
+Custom story titles are now parsed by a custom script to be automatically formatted to look exactly like pre-determined story-types!
+
 A custom title for the story, allowing for one-off types without needing to create a new story type.
 
 ### Pre-game or Post-game
